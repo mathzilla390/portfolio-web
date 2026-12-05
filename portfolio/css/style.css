@@ -1,0 +1,117 @@
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background-color:#000000;
+            color: white;
+            min-height:100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header, footer{
+            background-color: #1a1a1a; 
+            padding: 20px; 
+            text-align: center;
+        }
+
+        main {
+            flex: 1;
+            padding: 20px;
+        }
+
+        h1,h2,h3{
+            margin-top: 40px;
+            text-align: center;
+            color: #00ffcc;
+        }
+
+        a {
+            color: #03ffc8;
+            text-decoration: none; 
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: rgb(251, 255, 0);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto; 
+            padding: 0 20px;
+        }
+
+        .card {
+            background-color: #1a1a1a;
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+            width: 100%;
+            transition: 0.3s;
+        }
+        .projetos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .projeto {
+            background-color: #1a1a1a;
+            color: black;
+        }
+
+        .projeto:hover {
+            transform: scale(1.05);
+            filter: brightness(0.9);
+        }
+
+        .projeto h3 {
+            text-align: center;
+        }
+
+        .projeto p {
+            text-align: left;
+        }
+
+        ul {
+            list-style: none; 
+            margin-top: 20px; 
+        }
+
+        li {
+            margin-bottom: 15px;
+        }
+
+        strong {
+            color: #00ffcc;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 10px 25px;
+            background-color: #00ffcc;
+            color: black;
+            border-radius: 50px;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background-color: #242424;
+            color: cyan;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 8px;
+        }
